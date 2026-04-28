@@ -36,7 +36,7 @@ class FoodItem {
     required this.calories,
     required this.tags,
     required this.highlight,
-    required this.imageLabel,
+    required this.imageUrl,
   });
 
   final String id;
@@ -49,7 +49,7 @@ class FoodItem {
   final int calories;
   final List<String> tags;
   final String highlight;
-  final String imageLabel;
+  final String imageUrl;
 }
 
 class CartEntry {

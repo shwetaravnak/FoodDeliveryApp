@@ -78,7 +78,21 @@ class CartScreen extends StatelessWidget {
                                 radius: 28,
                                 backgroundColor:
                                     theme.colorScheme.primaryContainer,
-                                child: Text(entry.item.imageLabel),
+                                child: ClipOval(
+                                  child: Image.network(
+                                    entry.item.imageUrl,
+                                    width: 56,
+                                    height: 56,
+                                    fit: BoxFit.cover,
+                                    errorBuilder: (context, error, stackTrace) {
+                                      return Icon(
+                                        Icons.fastfood_rounded,
+                                        color:
+                                            theme.colorScheme.onPrimaryContainer,
+                                      );
+                                    },
+                                  ),
+                                ),
                               ),
                               const SizedBox(width: 16),
                               Expanded(

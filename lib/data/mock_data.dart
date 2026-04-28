@@ -27,7 +27,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 780,
         tags: ['Chef pick', 'Veg'],
         highlight: 'Best seller',
-        imageLabel: 'MARG',
+        imageUrl:
+            'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'pepper-burst',
@@ -41,7 +42,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 860,
         tags: ['Spicy', 'Popular'],
         highlight: 'Extra cheesy',
-        imageLabel: 'PPR',
+        imageUrl:
+            'https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'stack-burger',
@@ -55,7 +57,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 910,
         tags: ['Protein', 'Classic'],
         highlight: 'Juicy favorite',
-        imageLabel: 'DBL',
+        imageUrl:
+            'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'crispy-burger',
@@ -69,7 +72,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 840,
         tags: ['Crunchy', 'Crowd favorite'],
         highlight: 'Limited combo',
-        imageLabel: 'CHK',
+        imageUrl:
+            'https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'lava-cake',
@@ -83,7 +87,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 430,
         tags: ['Sweet', 'Warm'],
         highlight: 'Top rated',
-        imageLabel: 'LAVA',
+        imageUrl:
+            'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'berry-cheesecake',
@@ -97,7 +102,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 390,
         tags: ['Creamy', 'Fresh'],
         highlight: 'Smooth finish',
-        imageLabel: 'BERR',
+        imageUrl:
+            'https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'mango-fizz',
@@ -111,7 +117,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 180,
         tags: ['Cold', 'Refreshing'],
         highlight: 'Summer sip',
-        imageLabel: 'MNG',
+        imageUrl:
+            'https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=900&q=80',
       ),
       FoodItem(
         id: 'cold-brew',
@@ -125,7 +132,8 @@ class MockCatalogRepository implements CatalogRepository {
         calories: 150,
         tags: ['Coffee', 'Chilled'],
         highlight: 'Energy boost',
-        imageLabel: 'BREW',
+        imageUrl:
+            'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80',
       ),
     ];
 

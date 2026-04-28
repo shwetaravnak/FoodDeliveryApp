@@ -30,24 +30,21 @@ class ItemDetailScreen extends StatelessWidget {
                 width: double.infinity,
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(32),
-                  gradient: LinearGradient(
-                    colors: [
-                      theme.colorScheme.primaryContainer,
-                      theme.colorScheme.secondaryContainer,
-                    ],
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                  ),
+                  color: theme.colorScheme.primaryContainer,
                 ),
-                child: Center(
-                  child: Text(
-                    item.imageLabel,
-                    style: theme.textTheme.displaySmall?.copyWith(
-                      fontWeight: FontWeight.w900,
-                      color: theme.colorScheme.onPrimaryContainer,
-                      letterSpacing: 3,
-                    ),
-                  ),
+                clipBehavior: Clip.antiAlias,
+                child: Image.network(
+                  item.imageUrl,
+                  fit: BoxFit.cover,
+                  errorBuilder: (context, error, stackTrace) {
+                    return Center(
+                      child: Icon(
+                        Icons.fastfood_rounded,
+                        size: 56,
+                        color: theme.colorScheme.onPrimaryContainer,
+                      ),
+                    );
+                  },
                 ),
               ),
               const SizedBox(height: 24),

@@ -340,14 +340,16 @@ class _FoodCard extends StatelessWidget {
                       color: theme.colorScheme.primaryContainer,
                       borderRadius: BorderRadius.circular(18),
                     ),
-                    child: Center(
-                      child: Text(
-                        item.imageLabel,
-                        style: theme.textTheme.titleMedium?.copyWith(
-                          fontWeight: FontWeight.w900,
+                    clipBehavior: Clip.antiAlias,
+                    child: Image.network(
+                      item.imageUrl,
+                      fit: BoxFit.cover,
+                      errorBuilder: (context, error, stackTrace) {
+                        return Icon(
+                          Icons.fastfood_rounded,
                           color: theme.colorScheme.onPrimaryContainer,
-                        ),
-                      ),
+                        );
+                      },
                     ),
                   ),
                   const Spacer(),
